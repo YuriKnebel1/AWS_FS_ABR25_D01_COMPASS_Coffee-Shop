@@ -27,19 +27,19 @@ The Coffee Shop project aims to faithfully replicate a prototype available on Fi
 - LocalStorage API
 
 ## 📁 Project Structure
-/
-├── index.html
-├── README.MD
-├── styles/
-│ └── styles.css
-├── scripts/
-│ ├── index.js
-│ ├── subscribe.js
-│ ├── testimonials.js
-├── data/
-│ ├── all-items.json
-│ └── feedbacks.json
-├── libs/
-│ └── slick/
-├── assets/
-│ └── images/
+/ <br/>
+├── index.html <br/>
+├── README.MD <br/>
+├── styles/ <br/>
+│ └── styles.css <br/>
+├── scripts/ <br/>
+│ ├── index.js <br/>
+│ ├── subscribe.js <br/>
+│ ├── testimonials.js <br/>
+├── data/ <br/>
+│ ├── all-items.json <br/>
+│ └── feedbacks.json <br/>
+├── libs/ <br/>
+│ └── slick/ <br/>
+├── assets/ <br/>
+│ └── images/ <br/>
