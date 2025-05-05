@@ -1,0 +1,806 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  color: #FFF;
+  font-family: "Playfair Display";
+  font-size: 22px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+  width: 1366px;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+html {
+  scroll-behavior: smooth;
+}
+
+/* Hero Background Container */
+.hero-container {
+  width: 100%;
+  height: 100%;
+  background-image: url('/assets/images/full-hero-background.jpg');
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 30px 60px;
+  color: white;
+  position: relative;
+}
+
+/* Header Navigation */
+.navigation-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.site-logo {
+  color: #FFF;
+  font-family: "Clicker Script";
+  font-size: 35px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 40px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: white;
+  font-size: 14px;
+}
+
+.btn {
+  padding: 10px;
+  text-decoration: none;
+  color: #000;
+}
+
+.btn:hover {
+  background-color: #F9C06A;
+}
+
+.btn-header-order {
+  width: 100px;
+  height: 48px;
+  flex-shrink: 0;
+  border-radius: 24px;
+  background: #F9C06A;
+  box-shadow: 0px 6px 12px 0px rgba(249, 192, 106, 0.22);
+  color: #1E1E1E;
+  font-family: "Playfair Display";
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Hero Text Content */
+.hero-text-content {
+  max-width: 600px;
+  display: flex;
+  flex-direction: column;
+  /* gap: 24px; */
+  margin-bottom: 80px;
+}
+
+.hero-subtitle {
+color: #FFF;
+font-family: "Playfair Display";
+font-size: 22px;
+font-style: normal;
+font-weight: 500;
+line-height: normal;
+}
+
+.hero-title {
+  color: #FFF;
+  font-family: "Clicker Script";
+  font-size: 220px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+}
+
+.hero-description {
+  color: #FFF;
+  font-family: "Playfair Display";
+  font-size: 20px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 34px;
+}
+
+.btn-main-order {
+  width: 134px;
+  height: 48px;
+  flex-shrink: 0;
+  border-radius: 24px;
+  background: #F9C06A;
+  box-shadow: 0px 6px 12px 0px rgba(249, 192, 106, 0.22);
+  color: #1E1E1E;
+  font-family: "Playfair Display";
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+/* Discover Section */
+.discover-section {
+  background-color: #FFFEFC;
+  padding: 80px 60px 100px;
+  position: relative;
+}
+
+.discover-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 1240px;
+  margin: 0 auto;
+  gap: 60px;
+}
+
+.discover-text {
+  flex: 1;
+  max-width: 580px;
+}
+
+.discover-title {
+  color: #603809;
+  font-family: "Playfair Display";
+  font-size: 54px;
+  font-weight: 700;
+  margin-bottom: 24px;
+}
+
+.discover-description {
+  color: #707070;
+  font-size: 20px;
+  line-height: 34px;
+  font-weight: 400;
+  margin-bottom: 36px;
+}
+
+.btn-discover {
+  display: inline-block;
+  background: #F9C06A;
+  color: #1E1E1E;
+  font-family: "Playfair Display";
+  font-size: 16px;
+  font-weight: 700;
+  padding: 12px 28px;
+  border-radius: 24px;
+  text-decoration: none;
+  box-shadow: 0px 6px 12px rgba(249, 192, 106, 0.22);
+  position: relative;
+  z-index: 2;
+}
+
+.discover-image img {
+  max-width: 450px;
+  height: auto;
+}
+
+.coffee-splash {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 300px;
+  height: auto;
+  z-index: 1;
+  pointer-events: none;
+  flex-shrink: 0;
+}
+.menu-section {
+  background: #FFF7E7;
+  padding: 80px 60px;
+  text-align: center;
+}
+
+.menu-title {
+  font-family: "Playfair Display";
+  font-size: 42px;
+  color: #603809;
+  font-weight: 700;
+}
+
+.menu-subtitle {
+  color: #707070;
+  font-size: 18px;
+  margin: 10px auto 40px;
+  max-width: 600px;
+}
+
+.menu-cards-container {
+  display: flex;
+  justify-content: center;  /* centraliza a fila */
+  gap: 40px;                /* mesmo gap das imagens originais */
+  flex-wrap: wrap;
+  margin-bottom: 60px;
+}
+
+.menu-card {
+  width: 260px;                  /* ajuste pra caber 4 no centro */
+  border-radius: 10px;           
+  overflow: hidden;              /* faz a imagem "cortar" nas bordas */
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  background: #fff;              /* base branca */
+  display: flex;
+  flex-direction: column;
+}
+
+.menu-card img {
+  width: 100%;
+  height: 200px;             /* altura fixa, para todas as imagens terem o mesmo corte */
+  object-fit: cover;         /* cobre todo o espaço sem distorcer */
+}
+
+.card-content {
+  background: #FFF7E7;        /* bege claro, igual ao mockup */
+  padding: 16px;
+  flex: 1;                    /* preenche o resto do card */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Título do produto */
+.card-content h4 {
+  color: #603809;
+  font-family: "Playfair Display";
+  font-size: 18px;
+  font-weight: 700;
+  margin: 8px 0 4px;
+  text-align: center;
+}
+
+/* Descrição curta */
+.card-content p {
+  font-family: "Playfair Display";
+  font-size: 14px;
+  color: #333;
+  margin: 0 0 8px;
+  text-align: center;
+}
+
+/* Preço */
+.card-content .price {
+  font-weight: bold;
+  margin-bottom: 12px;
+}
+
+/* Botão Order Now */
+.card-content .btn-main-order {
+  margin-top: auto;   /* força o botão para baixo */
+  padding: 8px 20px;
+  border-radius: 20px;
+  background: #F9C06A;
+  box-shadow: 0 6px 12px rgba(249,192,106,0.22);
+  color: #1E1E1E;
+  font-family: "Playfair Display";
+  font-size: 16px;
+  font-weight: 700;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.menu-filters {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+
+.filter-btn {
+  padding: 8px 20px;
+  border-radius: 20px;
+  border: 2px solid #F9C06A;
+  background-color: transparent;
+  color: #603809;
+  font-weight: 500;
+  font-family: "Playfair Display";
+  transition: all 0.2s ease;
+  cursor: pointer;
+}
+
+.filter-btn.active {
+  background-color: #F9C06A;
+  color: #1E1E1E;
+  border-color: #F9C06A;
+}
+.menu-table-wrapper {
+  width: 1180px;
+  height: 580px;
+  overflow-y: auto;
+  margin: 0 auto;
+  border: 1px solid rgba(249, 192, 106, 0.42);
+  border-radius: 10px 10px 0 0;
+  background: #FFF;
+}
+
+/* Cabeçalho da Tabela */
+.menu-table thead tr {
+  height: 60px;
+  background: #FFEED8;
+  border-radius: 10px 10px 0 0;
+}
+
+.menu-table th {
+  font-family: 'Roboto', sans-serif;
+  font-size: 22px;
+  font-weight: 700;
+  color: #603809;
+  text-align: left;
+  padding: 0 24px;
+  height: 60px;
+}
+
+/* Corpo da Tabela */
+.menu-table {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed; /* 🔧 garante colunas alinhadas */
+}
+
+.menu-table td {
+  font-family: 'Roboto', sans-serif;
+  font-size: 22px;
+  font-weight: 400;
+  color: #968162;
+  height: 56px;
+  padding: 0 24px;
+  border-bottom: 1px solid rgba(68, 40, 8, 0.42);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  text-align: left;
+}
+
+.menu-table tr {
+  height: 56px;
+}
+.promo-section {
+  width: 1366px;
+  height: 574px;
+  display: flex;
+  position: relative;
+  /* 1) removido opacity geral */
+  /* 2) degradê com alpha apenas nas cores */
+  background: linear-gradient(
+    270deg,
+    rgba(96, 56, 9, 0.8) 38%,
+    rgba(37, 21, 3, 0.8) 99.95%
+  );
+  overflow: hidden;
+  padding: 54px 93px 53px 93px;
+  box-sizing: border-box;
+}
+
+.promo-content {
+  width: 100%;
+  max-width: 700px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+}
+
+.promo-title {
+  font-family: "Playfair Display";
+  font-size: 54px;
+  font-weight: 700;
+  color: white;
+  line-height: normal;
+  margin-bottom: 22px;
+}
+
+.promo-subtitle {
+  font-family: "Playfair Display";
+  font-size: 20px;
+  font-weight: 400;
+  color: white;
+  line-height: 34px;
+  margin-bottom: 32px;
+}
+
+.btn-promo {
+  width: 134px;
+  height: 48px;
+  border-radius: 24px;
+  background: #F9C06A;
+  box-shadow: 0px 6px 12px rgba(249, 192, 106, 0.22);
+  color: #1E1E1E;
+  font-family: "Playfair Display";
+  font-size: 16px;
+  font-weight: 700;
+  line-height: normal;
+  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+}
+
+.promo-image {
+  position: absolute;
+  right: 173px;
+  top: 54px;
+  width: 300px;
+  height: 467px;
+}
+
+.promo-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+/* ========== Testimonial Section ========== */
+.testimonials-section {
+  background: #FFF7E7;
+}
+.testimonials-container {
+  position: relative;
+  max-width: 1180px;       /* igual à largura da tabela anterior */
+  margin: 0 auto;
+  padding: 0;
+  text-align: center;
+}
+.testimonials-title {
+  font-family: "Playfair Display";
+  font-size: 48px;
+  font-weight: 700;
+  color: #603809;
+  margin-bottom: 8px;
+}
+.testimonials-subtitle {
+  font-family: "Playfair Display";
+  font-size: 18px;
+  font-weight: 400;
+  color: #707070;
+  margin-bottom: 60px;
+}
+
+/* Slick */
+.testimonials-carousel .testimonial-slide {
+  background: #FFF;
+  border: 1px solid rgba(249, 192, 106, 0.22);
+  border-radius: 10px;
+  padding: 60px 80px;
+  position: relative;
+  height: 400px;           /* ajuste para a altura desejada */
+  box-sizing: border-box;
+  overflow: hidden;        /* evita que estoure */
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 1180px; /* largura fixa */ 
+  margin: 0 auto;         /* centraliza cada slide */
+}
+.testimonials-carousel .slick-list {
+  overflow: hidden ;
+}
+.testimonial-slide blockquote {
+  position: relative;
+  font-family: "Playfair Display", serif;
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 34px;
+  color: #1E1E1E;
+  margin: 0 0 40px;
+}
+.testimonial-slide blockquote::before {
+  content: "\201C";             /* aspas curvas esquerda */
+  font-size: 80px;              /* ajuste maior como no design */
+  color: #603809;               /* mesma cor marrom */
+  position: absolute;
+  top: -20px;
+  left: -20px;
+  font-family: "Playfair Display", serif;
+  line-height: 1;
+}
+.testimonial-author {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+.testimonial-author img {
+  width: 120px;
+  height: 120px;
+  border-radius: 16px;
+  object-fit: cover;
+}
+.testimonial-author .name {
+  font-family: "Playfair Display";
+  font-size: 18px;
+  font-weight: 700;
+  color: #603809;
+}
+.testimonial-author .profession {
+  font-family: "Playfair Display";
+  font-size: 14px;
+  font-weight: 400;
+  color: #707070;
+}
+.testimonial-slide {
+  background: #FFF;
+  border: 1px solid #FFEED8;    /* bege-claro */
+  border-radius: 10px;
+  padding: 60px 80px;
+  box-sizing: border-box;
+  position: relative;
+  margin: 0 auto;               /* centra cada slide */
+  width: 100%;                  /* ocupa 1180px do container */
+}
+
+/* 5. Altura fixa para todos os slides */
+.testimonial-slide {
+  height: 360px;                /* ajuste se precisar mais/menos */
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+/* Custom arrows */
+.slick-prev,
+.slick-next {
+  width: 48px;
+  height: 48px;
+  background: #F9C06A !important;
+  border-radius: 12px !important;
+  z-index: 10;
+  top: 50%;
+  transform: translateY(-50%);
+}
+.slick-prev:before,
+.slick-next:before {
+  font-size: 24px !important;
+  color: #1E1E1E !important;
+}
+.slick-prev {
+  left: -24px;   /* metade da largura do botão */
+}
+.slick-next {
+  right: -24px;
+}
+.slick-prev,
+.slick-next {
+  width: 48px;
+  height: 48px;
+  background: #F9C06A !important;
+  border-radius: 12px !important;
+  z-index: 10;
+  top: 50%;
+  transform: translateY(-50%);
+}
+/* Splash decorations */
+.splash-top {
+  position: absolute;
+  top: -20px;
+  right: -40px;
+  width: 300px;
+  pointer-events: none;
+  z-index: 5;
+}
+.splash-bottom {
+  position: absolute;
+  bottom: -20px;
+  left: -40px;
+  width: 300px;
+  pointer-events: none;
+  z-index: 5;
+}
+.slick-prev,
+.slick-next {
+  background: none !important;
+  color: #1E1E1E;      /* cor da seta */
+  border: none;
+  box-shadow: none;
+}
+
+/* seta em si */
+.slick-prev:before,
+.slick-next:before {
+  font-size: 24px;
+  color: #1E1E1E !important;
+}
+
+/* remove qualquer efeito em hover, focus ou active */
+.slick-prev:hover,
+.slick-next:hover,
+.slick-prev:focus,
+.slick-next:focus {
+  background: #F9C06A !important;
+  outline: none;
+}
+.subscribe-section {
+  position: relative;
+  background: url("/assets/images/subscribe-bg.png") center/cover no-repeat;
+  width: 100%;
+  padding: 120px 0 80px;   /* mais espaço em cima e embaixo */
+  overflow: hidden;
+}
+
+.subscribe-container {
+  max-width: 1240px;
+  margin: 0 auto;
+  display: flex;
+  align-items: flex-start;    /* alinha pelo topo, não centro */
+  justify-content: flex-start;/* tudo encostado à esquerda */
+  padding: 0 60px;            /* mantém o espaçamento lateral */
+  position: relative;
+}
+.subscribe-text {
+  flex: 0 0 600px;            /* largura fixa para o texto/​form */
+}
+
+.subscribe-text h2 {
+  font-family: "Playfair Display";
+  font-size: 48px;
+  font-weight: 700;
+  margin-bottom: 16px;
+}
+
+.subscribe-text p {
+  font-family: "Playfair Display";
+  font-size: 18px;
+  margin-bottom: 24px;
+}
+
+#subscribe-form {
+  display: flex;
+  max-width: 500px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+#subscribe-form input {
+  flex: 1;
+  padding: 12px 16px;
+  border: none;
+  font-size: 16px;
+}
+
+#subscribe-form button {
+  background: #F9C06A;
+  border: none;
+  padding: 0 24px;
+  font-family: "Playfair Display";
+  font-weight: 700;
+  color: #1E1E1E;
+  cursor: pointer;
+}
+
+#unsubscribe-container {
+  margin-top: 16px;
+}
+
+.hidden {
+  display: none;
+}
+
+.subscribe-image {
+  position: absolute;
+  right: 100px;
+  top: -280px; /* invade seção de cima */
+  width: 400px;
+}
+/* Footer */
+.site-footer {
+  position: relative;
+  background: linear-gradient(270deg, #603809 0%, #251503 100%);
+  padding: 80px 60px 200px; /* espaço extra para a fileira de grãos */
+  color: #FFF;
+  overflow: hidden;
+  font-family: "Playfair Display", serif;
+}
+
+.footer-container {
+  max-width: 1240px;
+  margin: 0 auto;
+  display: flex;
+  gap: 60px;
+}
+
+/* Cada coluna */
+.footer-column {
+  flex: 1;
+}
+
+.footer-brand {
+  flex: 2;
+}
+
+/* Logo */
+.footer-logo {
+  font-family: "Clicker Script", cursive;
+  font-size: 32px;
+  margin-bottom: 16px;
+}
+
+/* Texto corrido */
+.footer-text {
+  font-size: 16px;
+  line-height: 1.6;
+  margin-bottom: 24px;
+  color: rgba(255,255,255,0.85);
+}
+
+/* Listas */
+.footer-heading {
+  font-size: 24px;
+  margin-bottom: 16px;
+  font-weight: 700;
+}
+
+.footer-list,
+.footer-contact {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-list li,
+.footer-contact li {
+  margin-bottom: 12px;
+}
+
+.footer-list a {
+  color: #FFF;
+  text-decoration: none;
+  font-size: 16px;
+  transition: color .2s;
+}
+
+.footer-list a:hover {
+  color: #F9C06A;
+}
+
+/* Social icons */
+.footer-social a {
+  margin-right: 16px;
+  color: #FFF;
+  font-size: 18px;
+  transition: color .2s;
+}
+
+.footer-social a:hover {
+  color: #F9C06A;
+}
+
+/* Beans image at bottom */
+.footer-beans {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  line-height: 0;
+}
+
+.footer-beans img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
