@@ -702,7 +702,11 @@ html {
   overflow: hidden;
   font-family: "Playfair Display", serif;
   padding: 60px 60px 0;
-  background: linear-gradient(180deg, #603809 100%, #382100 100%);
+  background-image: 
+    linear-gradient(to bottom, #442808 50%, #72420b 100%),
+    url('/assets/images/footer-beans.png');
+    background-blend-mode: multiply;
+    background-position-y: bottom;
 }
 
 .footer-container {
@@ -712,8 +716,8 @@ html {
   margin: 0 auto;
   display: flex;
   gap: 48px;
-  align-items: flex-end;
   padding-bottom: 78px;
+  padding-top: 100px;
 }
 
 .footer-brand {
@@ -730,34 +734,25 @@ html {
 }
 
 .footer-text {
-  font-size: 16px;
-  line-height: 1.6;
-  color: rgba(255,255,255,0.9);
   margin-bottom: 24px;
   max-width: 380px;
-}
-
-.footer-social a {
-  margin-right: 16px;
-  font-size: 20px;
   color: #FFF;
-  transition: color 0.2s;
-}
-
-.footer-social a:last-child {
-  margin-right: 0;
-}
-
-.footer-social a:hover {
-  color: #F9C06A;
+  font-family: "Playfair Display";
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 22px; 
 }
 
 .footer-heading {
-  font-family: "Playfair Display", serif;
-  font-size: 24px;
-  font-weight: 700;
-  margin-bottom: 24px;
   color: #FFF;
+  font-family: "Playfair Display";
+  font-size: 26px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+  display: flex;
+  justify-content: space-between;
 }
 
 .footer-list,
@@ -765,43 +760,37 @@ html {
   list-style: none;
   padding: 0;
   margin: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
 }
 
-.footer-list li {
+.footer-list, 
+.footer-contact li {
   margin-bottom: 10x;
+  padding: 5px;
 }
 
 .footer-list a {
-  font-family: "Playfair Display", serif;
-  font-size: 16px;
   color: #FFF;
-  text-decoration: none;
-  transition: color 0.2s;
-}
-
-.footer-list a:hover {
-  color: #F9C06A;
+  font-family: "Playfair Display";
+  font-size: 18px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 42px;
 }
 
 .footer-contact li {
-  margin-bottom: 10px;
-  font-family: "Playfair Display", serif;
-  font-size: 16px;
   color: #FFF;
-  line-height: 1.6;
+  font-family: "Playfair Display";
+  font-size: 18px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+  display: flex;
+  justify-content: space-between;
 }
 
-.footer-contact li:last-child {
-  margin-bottom: 0;
-}
-
-.footer-beans {
-  position: absolute;
-  bottom: 0;
-  left: 0;
-  width: 100%;
-  z-index: 0
-}
 
 .spinner {
   width: 60px;
