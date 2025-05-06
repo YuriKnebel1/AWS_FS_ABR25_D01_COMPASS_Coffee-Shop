@@ -1,13 +1,11 @@
 # Coffee Shop
 
-A fully responsive coffee shop website built for the CompassUOL AWS_FS_ABR25_D01 challenge.  
-Replicates fielmente o protótipo no Figma usando apenas HTML, CSS e JavaScript puros.
-
+A Coffee Shop website working only on 1366px screens (for now)
 ---
 
 ## Description
 
-The Coffee Shop project faithfully replicates a Figma prototype, featuring:
+The Coffee Shop project replicates a Figma prototype, featuring:
 - Hero section with background image
 - Dynamic “New Items” cards loaded from JSON
 - Filterable product table
@@ -27,6 +25,7 @@ The Coffee Shop project faithfully replicates a Figma prototype, featuring:
 - CSS hover effects on buttons  
 - Semantic HTML with BEM naming  
 - Separation of concerns (HTML / CSS / JS)
+- Spinner for loading files
 
 ---
 
