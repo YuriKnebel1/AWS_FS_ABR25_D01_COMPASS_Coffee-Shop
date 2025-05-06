@@ -15,9 +15,9 @@ document.addEventListener("DOMContentLoaded", () => {
         slide.innerHTML = `
           <blockquote>${item.message}</blockquote>
           <div class="testimonial-author">
-            <img src="${item.image_url}" alt="${item.full_name}">
             <div class="name">${item.full_name}</div>
             <div class="profession">${item.profession}</div>
+            <img src="${item.image_url}" alt="${item.full_name}">
           </div>`;
         container.append(slide);
       });
