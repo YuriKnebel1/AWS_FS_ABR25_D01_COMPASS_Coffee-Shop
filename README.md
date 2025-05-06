@@ -31,7 +31,7 @@ The Coffee Shop project aims to faithfully replicate a prototype available on Fi
 ├── index.html <br/>
 ├── README.MD <br/>
 ├── styles/ <br/>
-│ └── styles.css <br/>
+│ └── index.css <br/>
 ├── scripts/ <br/>
 │ ├── index.js <br/>
 │ ├── subscribe.js <br/>
