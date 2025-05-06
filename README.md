@@ -1,32 +1,46 @@
-# Coffee Shop - Desafio 01
+# Coffee Shop
 
-This project is a fully responsive coffee shop website created as part of the CompassUOL AWS_FS_ABR25_D01 challenge.
+A fully responsive coffee shop website built for the CompassUOL AWS_FS_ABR25_D01 challenge.  
+Replicates fielmente o protótipo no Figma usando apenas HTML, CSS e JavaScript puros.
 
-## 📜 Description
+---
 
-The Coffee Shop project aims to faithfully replicate a prototype available on Figma, using only HTML, CSS, and JavaScript. The website contains a hero section, dynamic product listings loaded from JSON, filterable tables, customer testimonials, and a subscription feature with email validation and persistence.
+## Description
 
-## 🚀 Functionalities
+The Coffee Shop project faithfully replicates a Figma prototype, featuring:
+- Hero section with background image
+- Dynamic “New Items” cards loaded from JSON
+- Filterable product table
+- Customer testimonials carousel
+- Email subscription with validation and LocalStorage persistence
 
-- ✅ Static layout based on Figma prototype
-- ✅ New items dynamically loaded from JSON (`all-items.json`)
-- ✅ Filter system by product type
-- ✅ Dynamic product table with scrollable content
-- ✅ Testimonials carousel using Slick library
-- ✅ Email subscription with localStorage integration
-- ✅ Styled buttons with `:hover` effect
-- ✅ Semantic HTML and BEM methodology
-- ✅ Fully modular code (HTML, CSS, JS separated)
+---
 
-## 🧰 Technologies Used
+## Features
 
-- HTML5
-- CSS3
-- JavaScript (ES6+)
-- Slick Carousel (local import)
-- LocalStorage API
+- Static layout based on Figma design  
+- Dynamic “New Items” section (from `data/all-items.json`)  
+- Product filters by `type`  
+- Scrollable product table  
+- Slick carousel for testimonials (`data/feedbacks.json`)  
+- Email subscription & “Unsubscribe” via LocalStorage  
+- CSS hover effects on buttons  
+- Semantic HTML with BEM naming  
+- Separation of concerns (HTML / CSS / JS)
 
-## 📁 Project Structure
+---
+
+## Technologies
+
+- **HTML5**  
+- **CSS3**  
+- **JavaScript (ES6+)**  
+- **Slick Carousel** (local import)  
+- **LocalStorage API**
+
+---
+
+## Project Structure
 / <br/>
 ├── index.html <br/>
 ├── README.MD <br/>
