@@ -17,7 +17,7 @@ body {
 }
 html {
   scroll-behavior: smooth;
-  background-color: #aa5c03;
+  background-color: #dbdbdb;
 }
 
 .hero-container {
@@ -64,9 +64,9 @@ html {
   font-weight: 500;
   line-height: normal;
 }
-
-.btn:hover {
-  background-color: #F9C06A;
+.nav-links a:hover {
+  color: #F9C06A;
+  cursor: pointer;
 }
 
 .btn-header-order {
@@ -153,19 +153,22 @@ html {
 .btn-promo:hover{
   transform: translateY(-2px);
   box-shadow: 0 8px 16px rgba(249,192,106,0.30);
+  cursor: pointer;
 }
 
 .discover-section {
   background-color: #FFFEFC;
-  padding: 80px 60px 100px;
+  padding-right: 60px;
+  padding-left: 60px;
   position: relative;
+  height: 600px;
 }
 
 .discover-container {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  max-width: 1240px;
+  max-width: auto;
   margin: 0 auto;
   gap: 60px;
 }
@@ -193,7 +196,8 @@ html {
   font-weight: 400;
   line-height: 34px;
   font-style: normal;
-  padding: 29px;
+  padding-top: 29px;
+  padding-bottom: 29px;
   width: 585px;
 }
 
@@ -222,7 +226,7 @@ html {
   position: absolute;
   bottom: 0;
   left: 0;
-  top: 491px;
+  top: 350px;
   width: 498px;
   height: auto;
   z-index: 1;
@@ -353,6 +357,11 @@ html {
   transition: all 0.2s ease;
   cursor: pointer;
 }
+.filter-btn:hover {
+  background-color: #F9C06A;
+  color: #1E1E1E;
+  border-color: #F9C06A;
+}
 
 .filter-btn.active {
   background-color: #F9C06A;
@@ -417,7 +426,7 @@ html {
   margin: 0 auto;
   height: 574px;
   display: flex;
-  background: linear-gradient(270deg, rgba(96,56,9,0.8) 38%, rgba(37,21,3,0.8) 99.95%);
+  background: linear-gradient(270deg, #603809 38%, #251503 99.95%);
   overflow: hidden;
   padding: 54px 93px 53px 93px;
   box-sizing: border-box;
@@ -538,10 +547,12 @@ html {
   position: relative;
   font-family: "Playfair Display", serif;
   font-size: 20px;
-  font-weight: 400;
-  line-height: 34px;
-  color: #1E1E1E;
+  color: #707070;
   margin: 0 0 40px;
+  text-align: center;
+  font-style: normal;
+  font-weight: 600, bold;
+  line-height: 36px;
 }
 .testimonial-slide blockquote::before {
   content: "\201C";
@@ -584,27 +595,33 @@ html {
   font-weight: 400;
   line-height: 34px;
 }
-.slick-prev,
-.slick-next {
-  width: 48px;
-  height: 48px;
-  background: #F9C06A !important;
-  border-radius: 12px !important;
-  z-index: 10;
+.testimonial-arrow {
+  position: absolute;
   top: 50%;
   transform: translateY(-50%);
+  width: 82px;
+  height: 82px;
+  background: #F9C06A;
+  border: none;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 40px;
+  color: #603809;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  z-index: 2;
 }
-.slick-prev:before,
-.slick-next:before {
-  font-size: 24px !important;
-  color: #1E1E1E !important;
+
+.testimonial-prev { left: -40px; }
+.testimonial-next { right: -40px; }
+
+.testimonial-arrow:hover {
+  transform: translateY(-50%) translateY(-4px);
+  box-shadow: 0 8px 16px rgba(249,192,106,0.30);
 }
-.slick-prev {
-  left: -24px;
-}
-.slick-next {
-  right: -24px;
-}
+
 .splash-top {
   position: absolute;
   top: 45px;
@@ -619,28 +636,10 @@ html {
   pointer-events: none;
   z-index: 5;
 }
-.slick-prev,
-.slick-next {
-  background: none !important;
-  color: #1E1E1E;
-  border: none;
-  box-shadow: none;
-}
-.slick-prev:before,
-.slick-next:before {
-  font-size: 24px;
-  color: #1E1E1E !important;
-}
-.slick-prev:hover,
-.slick-next:hover,
-.slick-prev:focus,
-.slick-next:focus {
-  background: #F9C06A !important;
-  outline: none;
-}
+
 .subscribe-section {
   position: relative;
-  height: 410px;
+  height: 400px;
   z-index: 1;
   width: 100%;
   overflow: visible;
@@ -648,7 +647,7 @@ html {
   padding: 120px 0 80px;
 }
 .subscribe-container {
-  max-width: 1240px;
+  max-width: auto;
   margin: 0 auto;
   display: flex;
   align-items: flex-start;
@@ -790,6 +789,10 @@ html {
   font-weight: 400;
   line-height: 42px;
 }
+.footer-list a:hover {
+  color: #F9C06A;
+  cursor: pointer;
+}
 
 .footer-contact li {
   color: #FFF;
@@ -800,6 +803,10 @@ html {
   line-height: normal;
   display: flex;
   justify-content: space-between;
+}
+.footer-contact li:hover {
+  color: #F9C06A;
+  cursor: pointer;
 }
 
 

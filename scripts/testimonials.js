@@ -30,8 +30,8 @@ document.addEventListener("DOMContentLoaded", () => {
         centerMode: false,
         centerPadding: '0px',
         adaptiveHeight: false,
-        prevArrow: '<button class="slick-prev">←</button>',
-        nextArrow: '<button class="slick-next">→</button>'
+        prevArrow: '<button type="button" class="testimonial-arrow testimonial-prev">←</button>',
+        nextArrow: '<button type="button" class="testimonial-arrow testimonial-next">→</button>',
       });
     })
     .catch(err => console.error("Erro ao carregar feedbacks:", err))
