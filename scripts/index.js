@@ -11,7 +11,7 @@ async function loadMenuData() {
     renderCards();
     renderTable("all");
   } catch (error) {
-    console.error("Erro ao carregar menu:", error);
+    console.error("Error loading menu:", error);
   } finally {
     spinner.classList.add("hidden");
   }

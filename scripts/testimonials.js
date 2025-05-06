@@ -34,7 +34,7 @@ document.addEventListener("DOMContentLoaded", () => {
         nextArrow: '<button type="button" class="testimonial-arrow testimonial-next">→</button>',
       });
     })
-    .catch(err => console.error("Erro ao carregar feedbacks:", err))
+    .catch(err => console.error("Error loading feedbacks:", err))
     .finally(() => {
       if (spinner) spinner.classList.add("hidden");
     });
