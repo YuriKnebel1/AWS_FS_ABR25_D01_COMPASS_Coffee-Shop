@@ -1,9 +1,9 @@
 document.addEventListener("DOMContentLoaded", () => {
-  const form       = document.getElementById("subscribe-form");
+  const form = document.getElementById("subscribe-form");
   const emailInput = document.getElementById("subscribe-email");
-  const btn        = document.getElementById("subscribe-btn");
-  const unsubDiv   = document.getElementById("unsubscribe-container");
-  const unsubBtn   = document.getElementById("unsubscribe-btn");
+  const btn = document.getElementById("subscribe-btn");
+  const unsubDiv = document.getElementById("unsubscribe-container");
+  const unsubBtn = document.getElementById("unsubscribe-btn");
   const emailLabel = document.getElementById("subscribed-email");
 
   const storedEmail = localStorage.getItem("subscribedEmail");

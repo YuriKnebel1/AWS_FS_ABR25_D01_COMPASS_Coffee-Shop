@@ -10,7 +10,7 @@ document.addEventListener("DOMContentLoaded", () => {
     .then(json => {
       const container = document.querySelector(".testimonials-carousel");
       json.data.forEach(item => {
-         const slide = document.createElement("div");
+        const slide = document.createElement("div");
         slide.classList.add("testimonial-slide");
         slide.innerHTML = `
           <blockquote>${item.message}</blockquote>

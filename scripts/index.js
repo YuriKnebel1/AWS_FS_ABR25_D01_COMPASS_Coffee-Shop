@@ -23,16 +23,16 @@ function renderCards() {
   cardContainer.innerHTML = newItems
     .map(
       (item) => `
-    <div class="menu-card">
-      <img src="${item.imagem_url || "assets/images/placeholder.png"}" alt="${item.name}">
-      <div class="card-content">
-        <h4>${item.name}</h4>
-        <p>${item.short_description}</p>
-        <p class="price">R$ ${item.price.toFixed(2)}</p>
-        <a href="#" class="btn btn-main-order">Order Now</a>
-      </div>
-    </div>
-  `
+        <div class="menu-card">
+          <img src="${item.imagem_url || "assets/images/placeholder.png"}" alt="${item.name}">
+          <div class="card-content">
+            <h4>${item.name}</h4>
+            <p>${item.short_description}</p>
+            <p class="price">R$ ${item.price.toFixed(2)}</p>
+            <a href="#" class="btn btn-main-order">Order Now</a>
+          </div>
+        </div>
+      `
     )
     .join("");
 }
@@ -51,12 +51,12 @@ function renderTable(filter = "all") {
   tbody.innerHTML = filtered
     .map(
       (item) => `
-    <tr>
-      <td>${item.name}</td>
-      <td>${item.type}</td>
-      <td>R$ ${item.price.toFixed(2)}</td>
-    </tr>
-  `
+        <tr>
+          <td>${item.name}</td>
+          <td>${item.type}</td>
+          <td>R$ ${item.price.toFixed(2)}</td>
+        </tr>
+      `
     )
     .join("");
 }

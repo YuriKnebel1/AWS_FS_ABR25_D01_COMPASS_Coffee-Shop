@@ -15,6 +15,7 @@ body {
   min-height: 100vh;
   overflow-x: hidden;
 }
+
 html {
   scroll-behavior: smooth;
   background-color: #dbdbdb;
@@ -64,6 +65,7 @@ html {
   font-weight: 500;
   line-height: normal;
 }
+
 .nav-links a:hover {
   color: #F9C06A;
   cursor: pointer;
@@ -147,12 +149,12 @@ html {
   transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
 
-.btn-main-order:hover, 
-.btn-header-order:hover, 
+.btn-main-order:hover,
+.btn-header-order:hover,
 .btn-discover:hover,
-.btn-promo:hover{
+.btn-promo:hover {
   transform: translateY(-2px);
-  box-shadow: 0 8px 16px rgba(249,192,106,0.30);
+  box-shadow: 0 8px 16px rgba(249, 192, 106, 0.30);
   cursor: pointer;
 }
 
@@ -272,7 +274,7 @@ html {
   width: 260px;
   border-radius: 10px;
   overflow: hidden;
-  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
   background: #fff;
   display: flex;
   flex-direction: column;
@@ -283,7 +285,7 @@ html {
   height: 200px;
   object-fit: cover;
   ;
-} 
+}
 
 .card-content {
   background: #FFF9F1;
@@ -327,7 +329,7 @@ html {
   padding: 8px 20px;
   border-radius: 20px;
   background: #F9C06A;
-  box-shadow: 0 6px 12px rgba(249,192,106,0.22);
+  box-shadow: 0 6px 12px rgba(249, 192, 106, 0.22);
   color: #1E1E1E;
   font-family: "Playfair Display";
   font-size: 16px;
@@ -357,6 +359,7 @@ html {
   transition: all 0.2s ease;
   cursor: pointer;
 }
+
 .filter-btn:hover {
   background-color: #F9C06A;
   color: #1E1E1E;
@@ -527,6 +530,7 @@ html {
   color: #707070;
   margin-bottom: 60px;
 }
+
 .testimonials-carousel .testimonial-slide {
   background: #FFF9F1;
   border: 1px solid rgba(249, 192, 106, 0.42);
@@ -540,9 +544,11 @@ html {
   margin: 0 auto;
   height: 524px;
 }
+
 .testimonials-carousel .slick-list {
   overflow: hidden;
 }
+
 .testimonial-slide blockquote {
   position: relative;
   font-family: "Playfair Display", serif;
@@ -554,6 +560,7 @@ html {
   font-weight: 600, bold;
   line-height: 36px;
 }
+
 .testimonial-slide blockquote::before {
   content: "\201C";
   color: var(--coffee, #603809);
@@ -563,6 +570,7 @@ html {
   font-weight: 700;
   line-height: 112px;
 }
+
 .testimonial-author {
   display: flex;
   flex-direction: column;
@@ -570,6 +578,7 @@ html {
   gap: 6px;
   margin-top: 24px;
 }
+
 .testimonial-author img {
   width: 112px;
   height: 112px;
@@ -578,6 +587,7 @@ html {
   box-shadow: 0px 6px 12px 0px rgba(249, 192, 106, 0.22);
 
 }
+
 .testimonial-author .name {
   color: var(--coffee, #603809);
   font-family: "Playfair Display";
@@ -586,6 +596,7 @@ html {
   font-weight: 700;
   line-height: normal;
 }
+
 .testimonial-author .profession {
   color: #707070;
   text-align: center;
@@ -595,6 +606,7 @@ html {
   font-weight: 400;
   line-height: 34px;
 }
+
 .testimonial-arrow {
   position: absolute;
   top: 50%;
@@ -614,12 +626,17 @@ html {
   z-index: 2;
 }
 
-.testimonial-prev { left: -40px; }
-.testimonial-next { right: -40px; }
+.testimonial-prev {
+  left: -40px;
+}
+
+.testimonial-next {
+  right: -40px;
+}
 
 .testimonial-arrow:hover {
   transform: translateY(-50%) translateY(-4px);
-  box-shadow: 0 8px 16px rgba(249,192,106,0.30);
+  box-shadow: 0 8px 16px rgba(249, 192, 106, 0.30);
 }
 
 .splash-top {
@@ -629,6 +646,7 @@ html {
   pointer-events: none;
   z-index: 5;
 }
+
 .splash-bottom {
   position: absolute;
   bottom: -20px;
@@ -646,6 +664,7 @@ html {
   background: linear-gradient(270deg, rgba(96, 56, 9, 0.8) 38%, rgba(37, 21, 3, 0.8) 99.95%), url("/assets/images/subscribe-bg.png") center center/cover no-repeat;
   padding: 120px 0 80px;
 }
+
 .subscribe-container {
   max-width: auto;
   margin: 0 auto;
@@ -655,33 +674,39 @@ html {
   padding: 0 60px;
   position: relative;
 }
+
 .subscribe-text {
   flex: 0 0 600px;
 }
+
 .subscribe-text h2 {
   font-family: "Playfair Display";
   font-size: 48px;
   font-weight: 700;
   margin-bottom: 16px;
 }
+
 .subscribe-text p {
   font-family: "Playfair Display";
   font-size: 18px;
   margin-bottom: 24px;
 }
+
 #subscribe-form {
   display: flex;
   max-width: 500px;
   height: 48px;
   overflow: hidden;
-  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
   border-radius: 2px;
 }
+
 #subscribe-form input {
   flex: 1;
   padding: 0 16px;
   border: none;
 }
+
 #subscribe-form button {
   border: none;
   padding: 0 24px;
@@ -691,12 +716,15 @@ html {
   background: #F9C06A;
   cursor: pointer;
 }
+
 #unsubscribe-container {
   margin-top: 16px;
 }
+
 .hidden {
   display: none;
 }
+
 .subscribe-image {
   position: absolute;
   top: -180px;
@@ -707,16 +735,17 @@ html {
   height: 420px;
   flex-shrink: 0;
 }
+
 .site-footer {
   position: relative;
   overflow: hidden;
   font-family: "Playfair Display", serif;
   padding: 60px 60px 0;
-  background-image: 
+  background-image:
     linear-gradient(to bottom, #442808 50%, #72420b 100%),
     url('/assets/images/footer-beans.png');
-    background-blend-mode: multiply;
-    background-position-y: bottom;
+  background-blend-mode: multiply;
+  background-position-y: bottom;
 }
 
 .footer-container {
@@ -751,7 +780,7 @@ html {
   font-size: 14px;
   font-style: normal;
   font-weight: 400;
-  line-height: 22px; 
+  line-height: 22px;
 }
 
 .footer-heading {
@@ -775,7 +804,7 @@ html {
   justify-content: space-evenly;
 }
 
-.footer-list, 
+.footer-list,
 .footer-contact li {
   margin-bottom: 10x;
   padding: 5px;
@@ -789,6 +818,7 @@ html {
   font-weight: 400;
   line-height: 42px;
 }
+
 .footer-list a:hover {
   color: #F9C06A;
   cursor: pointer;
@@ -804,6 +834,7 @@ html {
   display: flex;
   justify-content: space-between;
 }
+
 .footer-contact li:hover {
   color: #F9C06A;
   cursor: pointer;
@@ -821,8 +852,13 @@ html {
 }
 
 @keyframes spin {
-  0% { transform: rotate(0deg); }
-  100% { transform: rotate(360deg); }
+  0% {
+    transform: rotate(0deg);
+  }
+
+  100% {
+    transform: rotate(360deg);
+  }
 }
 
 .hidden {
