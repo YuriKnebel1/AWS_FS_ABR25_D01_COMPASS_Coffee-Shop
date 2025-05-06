@@ -101,15 +101,16 @@
   </section>
 
   <section class="subscribe-section">
-    <div class="subscribe-container">
+    <div class="wrapper subscribe-container">
       <div class="subscribe-text">
         <h2>Subscribe to get offers!</h2>
         <p>Don’t miss out on our latest news, updates, tips and special offers</p>
         <form id="subscribe-form">
-          <input type="email" id="email-input" placeholder="Enter your mail">
-          <button type="submit">Subscribe</button>
+          <input type="email" id="subscribe-email" placeholder="Enter your mail" required/>
+          <button type="submit" id="subscribe-btn">Subscribe</button>
         </form>
         <div id="unsubscribe-container" class="hidden">
+          <p>You're subscribed as <span id="subscribed-email"></span></p>
           <button id="unsubscribe-btn">Cancel subscription</button>
         </div>
       </div>
